@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content ="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Contact me</title>
+    </head>
+
+    <body>
+        <button class="darkmodetoggle"> Toggle Dark Mode</button>
+        <br>
+        <br>
+        <br>
+        <a href="../index.html" alt="return home" class="home">Home</a>
+        <br>
+        <br>
+        <br>
+    <div id="create-account">
+
+    <form name=account onsubmit="return validateForm()">
+    <label for="name">Username:</label>
+    <input type="text" id="name" name="name" >
+    <br>
+    <label for="email">Enter your email:</label>
+    <input type="email" id="email" name="email"  placeholder="yourname@example.com"  >
+    <br>
+    <label for="method">Choose a Method:</label>
+    <select name="Method">
+    <option value="email">Email</option>
+    <option value="phone">Phone</option>
+    <option value="none">None</option>
+    </select>
+    <br>
+    <br>
+    <br>
+    <label for="Message">Your message:</label><br>
+    <textarea id="Message" name="Message" rows="4" cols="20" maxlength="50" >What's your message oniichan? </textarea>
+    <br>
+    <input type="submit">
+    </form>
+</div>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+<script src="../main.js">
+</script>
+</body>

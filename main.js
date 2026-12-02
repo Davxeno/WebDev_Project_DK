@@ -44,3 +44,26 @@ backToTopBtn.addEventListener("click", () => {
     behavior: "smooth"
   });
 });
+
+function validateForm()
+{
+  
+let name=document.getElementById("name").value;
+
+let email = document.getElementById("email").value;
+
+let cont= document.getElementsByClassName("method").value;
+let message= document.getElementById("Message").value;
+
+  if (name == "" || email == "" || cont=="" || message =="")
+  {
+	alert("Form needs to be fully filled out");
+  }
+
+   let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email))
+     {
+    alert("Please enter a valid email address");
+    }
+
+}
